@@ -28,3 +28,5 @@ Two questions: Logic and Math
 
 Setback
 Using only one API (Gemini) to have better answers to the test. Had to type the questions into ChatGPT to answer the questions.
+
+The PowerPoint given has a voice recording in it
